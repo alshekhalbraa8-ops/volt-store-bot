@@ -1,0 +1,20 @@
+{
+  "token": "PUT_NEW_TOKEN_HERE",
+   "clientId": "1588516569401524226",
+  "guildId": "1436379197940568117",
+  "panelChannelId": "1588352985170452682",
+  "panelMessageId": "1588544829858652185",
+  "logsChannelId": "1588518556918611968",
+  "ticketsCategoryId": "1467212616643383469",
+  "staffRoleIds": [
+    "1436382565568352296",
+    "1588357526792048784",
+    "1588357284889890827"
+  ],
+  "adminRoleId": "1436382565568352296",
+  "lawsUrl": "5",
+  "aboutUrl": "https://discord.com/channels/1436379197940568117/1470895364025483497",
+  "color": 16711887,
+  "ticketPrefix": "VLT",
+  "maxTicketsPerUser": 1
+}
